@@ -4,7 +4,7 @@ A modern Full Stack Food Ordering Web Application built using React, Node.js, Ex
 
 ## 🚀 Live Demo
 
-Coming Soon...
+The storefront includes 16 dishes, menu filters, and a demo checkout. The hosted frontend can use a separately configured API via `VITE_API_URL`.
 
 ## 📸 Screenshots
 
@@ -40,9 +40,8 @@ Coming Soon...
 ```text
 Online-Food-Ordering-System/
 ├── client/
-├── server/
-├── public/
-├── package.json
+├── server(Node.js Backend)/backend/
+
 └── README.md
 ```
 
@@ -53,8 +52,8 @@ git clone https://github.com/SANNKUMARSAH/Online-Food-Ordering-System.git
 
 cd Online-Food-Ordering-System
 
-npm install
-
+cd client
+npm ci
 npm run dev
 ```
 
